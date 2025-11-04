@@ -1,0 +1,17 @@
+type Query {
+    hello(name: String): String!
+    books: [Book!]!
+    bookById(id: ID!): Book
+}
+
+type Mutation {
+    addBook(title: String!, author: String!, pages: Int!): Book!
+}
+
+type Book {
+    id: ID!
+    title: String!
+    author: String!
+    pages: Int!
+}
+
